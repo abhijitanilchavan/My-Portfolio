@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Me</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Font Awesome (for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .contact-section {
+      padding: 80px 0;
+      background-color: #ffffff;
+    }
+
+    .contact-section h2 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .form-control:focus {
+      border-color: #495057;
+      box-shadow: none;
+    }
+
+    .btn-custom {
+      background-color: #0d6efd;
+      color: #fff;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #084298;
+    }
+
+    .contact-info i {
+      color: #0d6efd;
+      margin-right: 10px;
+    }
+
+    .contact-info p, .contact-info a {
+      margin-bottom: 10px;
+      color: #343a40;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Contact Me</h2>
+        <p class="lead">Feel free to reach out for collaborations, job opportunities, or just a friendly hello 👋</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <!-- Contact Info -->
+        <div class="col-md-5 contact-info mb-4">
+          <h5 class="mb-4">📬 Contact Details</h5>
+          <p><i class="fas fa-envelope"></i><strong>Email:</strong> <a href="mailto:chavanabhijit319@gmail.com">chavanabhijit319@gmail.com</a></p>
+          <p><i class="fas fa-phone"></i><strong>Phone:</strong> <a href="tel:7020732126">7020732126</a></p>
+          <p><i class="fab fa-linkedin"></i><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+          <p><i class="fab fa-github"></i><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-md-7">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Type your message here..." required></textarea>
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-custom">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

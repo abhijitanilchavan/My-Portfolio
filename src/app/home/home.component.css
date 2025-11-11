@@ -1,0 +1,20 @@
+    .custom-btn {
+      background-color: #e63946; /* Button background */
+      color: #ffffff;            /* Text color */
+      padding: 12px 30px;        /* Top-bottom, Left-right padding */
+      font-size: 1rem;           /* Text size */
+      border: none;              /* No border */
+      border-radius: 6px;        /* Rounded corners */
+      cursor: pointer;           /* Pointer on hover */
+      transition: background-color 0.3s ease; /* Smooth hover transition */
+      height: 50px;              /* Fixed height */
+    }
+
+    .custom-btn:hover {
+      background-color: #d62828; /* Darker on hover */
+    }
+
+    .custom-btn:active {
+      transform: scale(0.98); /* Slight press effect */
+    }
+

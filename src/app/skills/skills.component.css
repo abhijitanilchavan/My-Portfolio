@@ -1,0 +1,36 @@
+ body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .skills-section {
+      padding: 60px 0;
+    }
+    .skills-section h2 {
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+    .skill-card {
+      background: white;
+      border: 1px solid #dee2e6;
+      border-radius: 8px;
+      padding: 25px;
+      transition: 0.3s ease;
+      height: 100%;
+    }
+    .skill-card:hover {
+      box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+    }
+    .skill-card i {
+      font-size: 1.5rem;
+      color: #0d6efd;
+      margin-right: 10px;
+    }
+    ul.skill-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul.skill-list li {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+    }
